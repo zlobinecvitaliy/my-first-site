@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Злобінець Віталій | Веб-візитка</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            --card-bg: rgba(30, 41, 59, 0.75);
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            max-width: 540px;
+            width: 100%;
+            padding: 40px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .bio {
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-size: 1.05rem;
+            margin-bottom: 28px;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+
+        .tag {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .tag:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-main);
+            background: rgba(15, 23, 42, 0.6);
+            padding: 16px 20px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.2s ease;
+        }
+
+        .link-item:hover {
+            border-color: var(--accent);
+            background: rgba(56, 189, 248, 0.1);
+            transform: translateX(4px);
+        }
+
+        .link-title {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .link-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .arrow {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            margin-top: 32px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="card">
+        <span class="badge">Учень 11 класу</span>
+        <h1>Злобінець Віталій</h1>
+        
+        <p class="bio">
+            Привіт! Я учень 11 класу. Поєдную активний спорт із логічними іграми, люблю проводити час на свіжому повітрі під улюблену музику та готуюся до випускних іспитів.
+        </p>
+
+        <div class="section-title">Мої інтереси</div>
+        <div class="tags">
+            <span class="tag">⚽ Футбол</span>
+            <span class="tag">♟️ Шахи</span>
+            <span class="tag">🎧 Музика</span>
+            <span class="tag">🚶 Прогулянки</span>
+        </div>
+
+        <div class="section-title">Улюблені сайти для навчання</div>
+        <div class="links">
+            <a href="https://zno.osvita.ua/" target="_blank" class="link-item">
+                <div>
+                    <div class="link-title">ЗНО-ОНЛАЙН</div>
+                    <div class="link-desc">Зручна підготовка та тренувальні тести до НМТ</div>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="https://lms.e-school.net.ua/" target="_blank" class="link-item">
+                <div>
+                    <div class="link-title">Всеукраїнська школа онлайн</div>
+                    <div class="link-desc">Відеоуроки, конспекти та тести за шкільною програмою</div>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="https://prometheus.org.ua/" target="_blank" class="link-item">
+                <div>
+                    <div class="link-title">Prometheus</div>
+                    <div class="link-desc">Онлайн-курси для підготовки до іспитів та саморозвитку</div>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+
+        <footer>
+            Створено за допомогою ШІ • 2026
+        </footer>
+    </main>
+
+</body>
+</html>
